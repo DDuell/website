@@ -1,0 +1,5 @@
+/*-- scss:rules --*/
+.navbar { border-bottom: 1px solid #dfe3e8; box-shadow: inset 0 4px 0 #003361; }
+.navbar-brand .navbar-title { font-weight: 700; }
+.navbar .nav-link.active { color: #003361 !important; box-shadow: inset 0 -3px 0 #f39200; }
+.navbar .nav-link:hover { color: #f39200 !important; }

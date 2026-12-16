@@ -39,8 +39,8 @@ format:
     toc: false
     lang: en
 
-# Layout options under review: render with `quarto render --profile classic|minimal|modern`.
-# Once one is chosen, its settings get folded into this file and the profiles are removed.
+# Classic layout in UIBK colours, two navbar variants under review:
+# `quarto render --profile blue|light`. The chosen one gets folded into this file.
 profile:
-  group: [classic, minimal, modern]
-  default: classic
+  group: [blue, light]
+  default: blue

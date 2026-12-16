@@ -1,6 +1,0 @@
-website:
-  navbar:
-    background: light
-format:
-  html:
-    theme: [litera, styles/minimal.scss]
