@@ -11,6 +11,8 @@ website:
   description: "Dominik Duell, political scientist at the University of Innsbruck, studies collective action and cooperation in diverse societies and the role of representative democracy, using lab and survey experiments."
   open-graph: true
   navbar:
+    background: "#ffffff"
+    foreground: "#003361"
     left:
       - href: index.qmd
         text: Home
@@ -34,13 +36,7 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, styles/uibk.scss]
     css: styles/base.css
     toc: false
     lang: en
-
-# Classic layout in UIBK colours, two navbar variants under review:
-# `quarto render --profile blue|light`. The chosen one gets folded into this file.
-profile:
-  group: [blue, light]
-  default: blue

@@ -21,3 +21,7 @@ a:hover { text-decoration-color: $uibk-orange; }
 .pub-links a { color: $uibk-blue; }
 .pub-links a:hover { background: $uibk-orange; border-color: $uibk-orange; color: #fff; }
 @media (max-width: 700px) { .home-hero { flex-direction: column; } }
+.navbar { border-bottom: 1px solid #dfe3e8; box-shadow: inset 0 4px 0 #003361; }
+.navbar-brand .navbar-title { font-weight: 700; }
+.navbar .nav-link.active { color: #003361 !important; box-shadow: inset 0 -3px 0 #f39200; }
+.navbar .nav-link:hover { color: #f39200 !important; }

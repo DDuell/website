@@ -1,7 +1,0 @@
-website:
-  navbar:
-    background: "#003361"
-    foreground: "#ffffff"
-format:
-  html:
-    theme: [cosmo, styles/uibk.scss, styles/navbar-blue.scss]

@@ -22,7 +22,7 @@ Personal academic website, built with [Quarto](https://quarto.org) and published
 
 ```sh
 quarto preview                      # live preview (default layout)
-quarto render --profile minimal     # try another layout: classic | minimal | modern
+
 ```
 
 ## One-time setup
