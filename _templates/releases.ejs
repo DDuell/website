@@ -1,0 +1,6 @@
+<table class="table release-table">
+<thead><tr><th>Release</th><th>Version</th><th>Date</th><th>Data</th><th>Codebook</th></tr></thead>
+<tbody>
+<% for (const item of items) { %><tr <%= metadataAttrs(item) %>><td><%= item.title %></td><td><%= item.version %></td><td><%= item.date %></td><td><a href="https://doi.org/<%= item.doi %>"><%= item.doi %></a></td><td><% if (item.codebook) { %><a href="<%= item.codebook %>">PDF</a><% } %></td></tr>
+<% } %></tbody>
+</table>

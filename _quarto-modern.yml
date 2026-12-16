@@ -1,0 +1,7 @@
+website:
+  navbar:
+    background: "#1f2937"
+    foreground: "#ffffff"
+format:
+  html:
+    theme: [flatly, styles/modern.scss]

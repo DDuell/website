@@ -1,0 +1,89 @@
+# Single source for every publication on the site.
+# Feeds Home (recent), Research (by line), Publications (full list), Data (replication), and project pages.
+#
+# Fields:
+#   type:      article | chapter | working-paper | in-progress
+#   title, authors, year, venue
+#   line:      research line for the Research page:
+#              institutions | identities | expectations | representation | applications
+#   project:   e.g. afp3 (collects the paper on that project page)
+#   doi:       publisher DOI
+#   pdf:       own preprint/working paper in files/papers/ (never publisher PDFs)
+#   appendix:  appendix PDF
+#   dataverse: Harvard Dataverse DOI of the replication package
+#
+# PLACEHOLDERS: venues/years from the Nov 2026 audit; titles, co-authors and DOIs still to fill in.
+
+- title: "[Collective punishment and participation]"
+  authors: "Duell et al. [to confirm]"
+  year: 2024
+  venue: "Political Science Research and Methods"
+  type: article
+  line: institutions
+  dataverse: "10.7910/DVN/XXXXXX"
+
+- title: "[Polarization and selection]"
+  authors: "Duell et al. [to confirm]"
+  year: 2019
+  venue: "Journal of Economic Behavior & Organization"
+  type: article
+  line: identities
+
+- title: "[Strategic discrimination]"
+  authors: "Duell et al. [to confirm]"
+  year: 2021
+  venue: "Journal of Politics"
+  type: article
+  line: identities
+  dataverse: "10.7910/DVN/YYYYYY"
+
+- title: "[Social identity and accountability]"
+  authors: "Duell et al. [to confirm]"
+  year: 2015
+  venue: "American Journal of Political Science"
+  type: article
+  line: identities
+
+- title: "Follow the Majority [full title to confirm]"
+  authors: "Duell et al. [to confirm]"
+  year: 2022
+  venue: "Political Science Research and Methods"
+  type: article
+  line: expectations
+
+- title: "Strategic Uncertainty and Group Bias"
+  authors: "Hafer, Landa, and Duell [order to confirm]"
+  year: 2026
+  venue: "Working paper"
+  type: working-paper
+  line: expectations
+  pdf: "#"
+
+- title: "[Women's empowerment]"
+  authors: "Duell et al. [to confirm]"
+  year: 2025
+  venue: "Political Behavior"
+  type: article
+  line: representation
+
+- title: "[Candidate inferences]"
+  authors: "Duell et al. [to confirm]"
+  year: 2019
+  venue: "Electoral Studies"
+  type: article
+  line: representation
+
+- title: "[Neutrality and solidarity survey experiment]"
+  authors: "Senn and Duell [to confirm]"
+  year: 2026
+  venue: "[venue to confirm]"
+  type: article
+  line: applications
+  project: afp3
+
+- title: "[AFP3 chapter]"
+  authors: "[to confirm]"
+  year: 2026
+  venue: "[edited volume to confirm]"
+  type: chapter
+  project: afp3

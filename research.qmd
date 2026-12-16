@@ -1,0 +1,70 @@
+---
+title: "Research"
+listing:
+  - id: institutions
+    contents: content/publications.yml
+    template: _templates/publications.ejs
+    include: { line: institutions }
+    sort: "year desc"
+  - id: identities
+    contents: content/publications.yml
+    template: _templates/publications.ejs
+    include: { line: identities }
+    sort: "year desc"
+  - id: expectations
+    contents: content/publications.yml
+    template: _templates/publications.ejs
+    include: { line: expectations }
+    sort: "year desc"
+  - id: representation
+    contents: content/publications.yml
+    template: _templates/publications.ejs
+    include: { line: representation }
+    sort: "year desc"
+  - id: applications
+    contents: content/publications.yml
+    template: _templates/publications.ejs
+    include: { line: applications }
+    sort: "year desc"
+---
+
+I study how large and diverse societies manage to act collectively, and whether representative democracy actually helps them do it. My lab and survey experiments look at how institutions, identities, and expectations shape cooperation when groups differ.
+
+*The paragraphs below are placeholders: two or three sentences per line still to be written.*
+
+## Institutions {#line-institutions}
+
+How institutions such as collective punishment and participation rules shape cooperation. *(placeholder)*
+
+::: {#institutions}
+:::
+
+## Identities {#line-identities}
+
+How group identities, polarization and discrimination affect cooperation and accountability. *(placeholder)*
+
+::: {#identities}
+:::
+
+## Expectations and coordination {#line-expectations}
+
+How beliefs about what others will do (majorities, dissent, strategic uncertainty) drive coordination across groups. *(placeholder)*
+
+::: {#expectations}
+:::
+
+## Representation {#line-representation}
+
+How voters draw inferences about representatives, and who gets represented. *(placeholder)*
+
+::: {#representation}
+:::
+
+## Applications {#line-applications}
+
+Central banks, immigration enforcement, defense and collective security, foreign aid, algorithmic governance. *(placeholder)*
+
+::: {#applications}
+:::
+
+[Full chronological list →](publications.qmd)

@@ -1,0 +1,14 @@
+.pub-list { list-style: none; padding-left: 0; }
+.pub-list li { margin-bottom: .9rem; line-height: 1.45; }
+.pub-title { font-weight: 600; }
+.pub-links a { font-size: .8rem; margin-right: .5rem; padding: .05rem .4rem; border: 1px solid currentColor; border-radius: 3px; text-decoration: none; white-space: nowrap; }
+.course-table td, .course-table th { vertical-align: top; }
+.home-photo { flex: 0 0 auto; }
+.home-photo img { max-width: none; height: auto; }
+.home-photo p, .home-photo figure { margin: 0; }
+.home-lines { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+.home-line h3 { font-size: 1rem; margin: 0 0 .25rem; }
+.home-line p { font-size: .9rem; margin: 0; }
+.press-box { margin-top: 2rem; padding: 1rem 1.25rem; border-left: 4px solid var(--bs-primary, #0C2340); background: rgba(0,0,0,.035); font-size: .92rem; }
+.home-pitch { font-size: 1.08rem; }
+#title-block-header .description { display: none; }

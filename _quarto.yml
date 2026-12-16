@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "projects/*.qmd"
+
+website:
+  title: "Dominik Duell"
+  site-url: "https://dominikduell.com/"
+  description: "Dominik Duell, political scientist at the University of Innsbruck, studies collective action and cooperation in diverse societies and the role of representative democracy, using lab and survey experiments."
+  open-graph: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: projects.qmd
+        text: Projects
+      - href: data.qmd
+        text: Data
+      - href: teaching.qmd
+        text: Teaching
+      - href: cv.qmd
+        text: CV
+      - href: contact.qmd
+        text: Contact & press
+  page-footer:
+    left: "© 2026 Dominik Duell"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: cosmo
+    css: styles/base.css
+    toc: false
+    lang: en
+
+# Layout options under review: render with `quarto render --profile classic|minimal|modern`.
+# Once one is chosen, its settings get folded into this file and the profiles are removed.
+profile:
+  group: [classic, minimal, modern]
+  default: classic

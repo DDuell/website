@@ -1,0 +1,7 @@
+website:
+  navbar:
+    background: "#0C2340"
+    foreground: "#ffffff"
+format:
+  html:
+    theme: [cosmo, styles/classic.scss]

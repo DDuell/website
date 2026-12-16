@@ -1,0 +1,46 @@
+---
+title: "Publications"
+listing:
+  - id: articles
+    contents: content/publications.yml
+    template: _templates/publications.ejs
+    include: { type: article }
+    sort: "year desc"
+  - id: chapters
+    contents: content/publications.yml
+    template: _templates/publications.ejs
+    include: { type: chapter }
+    sort: "year desc"
+  - id: working
+    contents: content/publications.yml
+    template: _templates/publications.ejs
+    include: { type: working-paper }
+    sort: "year desc"
+  - id: progress
+    contents: content/publications.yml
+    template: _templates/publications.ejs
+    include: { type: in-progress }
+    sort: "year desc"
+---
+
+Full chronological list. For the same papers grouped by theme, see [Research](research.qmd).
+
+## Journal articles
+
+::: {#articles}
+:::
+
+## Book chapters
+
+::: {#chapters}
+:::
+
+## Working papers
+
+::: {#working}
+:::
+
+## Work in progress
+
+::: {#progress}
+:::

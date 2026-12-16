@@ -1,0 +1,29 @@
+---
+title: "Projects"
+---
+
+*Placeholder descriptions: one or two sentences, funder, role and period per project still to be added.*
+
+## Austrian Foreign Policy Panel Project (AFP3)
+
+A panel survey of Austrian public opinion on foreign policy, run with partners at the Austrian foreign ministry and the University of Innsbruck. **Role: [to be specified, e.g. co-PI, survey design, data lead].** [Project page and data releases →](projects/afp3.qmd)
+
+## Algorithmic governance (Norway)
+
+*(description to be added)*
+
+## Rebels (Thyssen Foundation)
+
+*(description to be added)*
+
+## Ukrainian refugees (AMS)
+
+*(description to be added)*
+
+## British Academy / Leverhulme
+
+*(description to be added)*
+
+## Qualtrics
+
+*(description to be added)*
