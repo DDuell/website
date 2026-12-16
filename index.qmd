@@ -52,7 +52,7 @@ Candidate inferences, women's empowerment, representation bias.
 :::
 ::: {.home-line}
 ### [Applications](research.qmd#line-applications)
-Central banks, migration, defense, foreign aid, algorithmic governance.
+Central banks, migration, defense, foreign aid.
 :::
 :::
 

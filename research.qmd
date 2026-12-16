@@ -62,7 +62,7 @@ Representative democracy rests on citizens' ability to choose representatives wh
 
 ## Applications {#line-applications}
 
-The same questions run through specific policy fields: how central bank communication relates to public opinion, what citizens consider fair in immigration enforcement, when states' citizens support solidarity in collective defense, how foreign aid affects motivation, and how people judge algorithmic decisions by government.
+The same questions run through specific policy fields: how central bank communication relates to public opinion, what citizens consider fair in immigration enforcement, when states' citizens support solidarity in collective defense, and how foreign aid affects motivation.
 
 ::: {#applications}
 :::
