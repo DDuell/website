@@ -30,7 +30,7 @@ listing:
 
 I study how large and diverse societies manage to act collectively, and whether representative democracy actually helps them do it. My lab and survey experiments look at how institutions, identities, and expectations shape cooperation when groups differ.
 
-*Draft texts, to be edited.*
+
 
 ## Institutions {#line-institutions}
 
