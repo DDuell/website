@@ -1,89 +1,237 @@
 # Single source for every publication on the site.
-# Feeds Home (recent), Research (by line), Publications (full list), Data (replication), and project pages.
+# Feeds Home (recent), Research (by line), Publications (full list), Data (replication), project pages.
 #
 # Fields:
-#   type:      article | chapter | working-paper | in-progress
-#   title, authors, year, venue
-#   line:      research line for the Research page:
-#              institutions | identities | expectations | representation | applications
-#   project:   e.g. afp3 (collects the paper on that project page)
-#   doi:       publisher DOI
-#   pdf:       own preprint/working paper in files/papers/ (never publisher PDFs)
-#   appendix:  appendix PDF
-#   dataverse: Harvard Dataverse DOI of the replication package
+#   type:        article | chapter | working-paper | in-progress
+#   title, year, venue; with: co-authors (as on the old site, not author order) (journal, volume(issue) or "forthcoming")
+#   line:        research line on the Research page:
+#                institutions | identities | expectations | representation | applications
+#                (leave out to list a paper only on Publications)
+#   project:     e.g. afp3 (collects the paper on that project page)
+#   doi:         publisher DOI; else url: publisher page
+#   pdf:         own preprint/working paper in files/papers/ (never publisher PDFs)
+#   appendix:    appendix PDF or URL
+#   dataverse:   Harvard Dataverse DOI of the replication package
+#   replication: other replication link (e.g. GitHub) when there is no Dataverse DOI
 #
-# PLACEHOLDERS: venues/years from the Nov 2026 audit; titles, co-authors and DOIs still to fill in.
+# Imported from the old site (index.html) on 2026-12-16.
+# TODO marks: files that lived on the old server and need re-adding (own PDFs) or a Dataverse upload.
 
-- title: "[Collective punishment and participation]"
-  authors: "Duell et al. [to confirm]"
+# ---- Articles ----
+- title: "Voices of the Party Base: How Supporters Want Established Parties to Respond to New Parties"
+  with: "Lea Kaftan, Sven-Oliver Proksch, Jonathan Slapin, and Christopher Wratil"
+  year: 2026
+  venue: "European Journal of Political Research, forthcoming"
+  type: article
+  line: expectations
+  doi: "10.1017/S1475676525100625"
+  dataverse: "10.7910/DVN/SNEYXG"
+
+- title: "Central Bank Communication as Public Opinion?"
+  with: "Nicole Baerg and Will Lowe"
+  year: 2025
+  venue: "Journal of Political Institutions and Political Economy, 6(2)"
+  type: article
+  line: applications
+  doi: "10.1561/113.00000123"
+
+- title: "How Political Representation Empowers Women"
+  with: "Emily West"
+  year: 2025
+  venue: "Political Behavior, 47"
+  type: article
+  line: representation
+  doi: "10.1007/s11109-024-09948-4"
+  dataverse: "10.7910/DVN/2MXKOT"
+
+- title: "The Immigration Discrimination Dilemma"
+  with: "Mollie Gerver, Miranda Simon, and Patrick Lown"
   year: 2024
-  venue: "Political Science Research and Methods"
+  venue: "Ethics and Global Politics, 17"
+  type: article
+  line: applications
+  doi: "10.1080/16544951.2024.2377848"
+  # TODO: replication zip was on the old server -> upload to Dataverse, add dataverse: DOI
+
+- title: "Cooperation through Collective Punishment and Participation"
+  with: "Friederike Mengel, Eric Mohlin, and Simon Weidenholzer"
+  year: 2024
+  venue: "Political Science Research and Methods, 12(3)"
   type: article
   line: institutions
-  dataverse: "10.7910/DVN/XXXXXX"
+  doi: "10.1017/psrm.2023.52"
+  appendix: "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS2049847023000523/resource/name/S2049847023000523sup001.pdf"
+  dataverse: "10.7910/DVN/6ZGU1X"
 
-- title: "[Polarization and selection]"
-  authors: "Duell et al. [to confirm]"
-  year: 2019
-  venue: "Journal of Economic Behavior & Organization"
-  type: article
-  line: identities
-
-- title: "[Strategic discrimination]"
-  authors: "Duell et al. [to confirm]"
-  year: 2021
-  venue: "Journal of Politics"
-  type: article
-  line: identities
-  dataverse: "10.7910/DVN/YYYYYY"
-
-- title: "[Social identity and accountability]"
-  authors: "Duell et al. [to confirm]"
-  year: 2015
-  venue: "American Journal of Political Science"
-  type: article
-  line: identities
-
-- title: "Follow the Majority [full title to confirm]"
-  authors: "Duell et al. [to confirm]"
-  year: 2022
-  venue: "Political Science Research and Methods"
+- title: "The Rhyme and Reason of Rebel Support: Exploring European Voters' Attitudes Towards Dissident MPs"
+  with: "Lea Kaftan, Sven-Oliver Proksch, Jonathan Slapin, and Christopher Wratil"
+  year: 2024
+  venue: "Political Science Research and Methods, 12(2)"
   type: article
   line: expectations
+  url: "https://www.cambridge.org/core/journals/political-science-research-and-methods/article/rhyme-and-reason-of-rebel-support-exploring-european-voters-attitudes-toward-dissident-mps/2C4EFC312B18D90D8C020AB88A46617B"
+  appendix: "https://static.cambridge.org/content/id/urn:cambridge.org:id:article:S2049847023000262/resource/name/S2049847023000262sup001.pdf"
+  dataverse: "10.7910/DVN/MWTZBD"
 
-- title: "Strategic Uncertainty and Group Bias"
-  authors: "Hafer, Landa, and Duell [order to confirm]"
+- title: "Proportional Immigration Enforcement"
+  with: "Mollie Gerver and Patrick Lown"
+  year: 2023
+  venue: "Journal of Politics, 85(3)"
+  type: article
+  line: applications
+  doi: "10.1086/723990"
+  dataverse: "10.7910/DVN/ZFOTRO"
+  # TODO: appendix PDF (papers/gerverDuellLown_proportionalImmigrationEnforcement_appendix.pdf)
+
+- title: "Communicating the Rift: Voter Perceptions of Intra-Party Dissent in Parliaments"
+  with: "Lea Kaftan, Sven-Oliver Proksch, Jonathan Slapin, and Christopher Wratil"
+  year: 2023
+  venue: "Journal of Politics, 85(1)"
+  type: article
+  line: expectations
+  doi: "10.1086/720645"
+  # TODO: appendix PDF (papers/duellKaftanProkschSlapinWratil_rift_appendix.pdf)
+  # TODO: replication zip (data/JOP_replicationFiles.zip) -> Dataverse
+
+- title: "Follow the Majority? How Voters Coordinate Electoral Support to Secure Club Goods"
+  year: 2022
+  venue: "Political Science Research and Methods, 10(3)"
+  type: article
+  line: expectations
+  url: "https://www.cambridge.org/core/journals/political-science-research-and-methods/article/abs/follow-the-majority-how-voters-coordinate-electoral-support-to-secure-club-goods/B267114B759FEDC85A192B5A7EE660FB"
+  dataverse: "10.7910/DVN/EDGO9P"
+  # TODO: appendix PDF (papers/DDuell_followMajority_onlineAppendix.pdf)
+
+- title: "Understanding Causal Mechanisms in the Study of Group Bias"
+  with: "Dimitri Landa"
+  year: 2022
+  venue: "Behavioral and Brain Sciences, 45"
+  type: article
+  line: identities
+  url: "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/understanding-causal-mechanisms-in-the-study-of-group-bias/6AC75A5625C0B43F0F02034957B56C8E"
+
+- title: "Strategic Discrimination in Hierarchies"
+  with: "Dimitri Landa"
+  year: 2021
+  venue: "Journal of Politics, 83(2)"
+  type: article
+  line: identities
+  doi: "10.1086/709860"
+  # TODO: appendix PDF (papers/duellLanda_strategicDiscrimination_appendix.pdf)
+  # TODO: data (ATT/ATT_data.csv) -> Dataverse
+
+- title: "Political Polarization and Selection in Representative Democracies"
+  with: "Justin Valasek"
+  year: 2019
+  venue: "Journal of Economic Behavior and Organization, 168"
+  type: article
+  line: identities
+  url: "https://www.sciencedirect.com/science/article/abs/pii/S0167268119303117"
+
+- title: "Do Citizens Make Inferences from Political Candidate Characteristics When Aiming for Substantive Representation?"
+  with: "Sveinung Arnesen and Mikael Johannesson"
+  year: 2019
+  venue: "Electoral Studies, 57"
+  type: article
+  line: representation
+  url: "http://authors.elsevier.com/sd/article/S0261379418302257"
+  replication: "https://github.com/mikajoh/descr"
+  # TODO: appendix PDF (papers/arnesenDuellJohannesson_suppInfo.pdf)
+
+- title: "Social Identity and Electoral Accountability"
+  with: "Dimitri Landa"
+  year: 2015
+  venue: "American Journal of Political Science, 59(3)"
+  type: article
+  line: identities
+  doi: "10.1111/ajps.12128"
+  dataverse: "10.7910/DVN/24800"
+  # TODO: appendix PDF (papers/IDACC_supplemental_appendix.pdf)
+
+- title: "Which Parties Can Lead Opinion? Experimental Evidence on Partisan Cue Taking in Multiparty Democracies"
+  with: "Ted Brader and Joshua Tucker"
+  year: 2013
+  venue: "Comparative Political Studies, 46(11)"
+  type: article
+  doi: "10.1177/0010414012453452"
+  # TODO: replication zip (replication_files/BraderTuckerDuell_CPS2013_replicationFiles.zip) -> Dataverse
+
+# ---- Book chapters ----
+- title: "Do Arguments About Immigration Ethics Change Minds?"
+  with: "Mollie Gerver, Patrick Lown, and Miranda Simon"
   year: 2026
-  venue: "Working paper"
+  venue: "In Why Political Theory Needs Social Science, edited by Alice Baderin and David Miller"
+  type: chapter
+  line: applications
+
+- title: "Experimental Immigration Ethics"
+  with: "Mollie Gerver and Patrick Lown"
+  year: 2023
+  venue: "In Advances in Experimental Political Philosophy, edited by Matthew Lindauer"
+  type: chapter
+
+- title: "Experimental Research Design in the Study of Electoral Systems"
+  with: "Joshua Tucker"
+  year: 2018
+  venue: "In The Oxford Handbook of Electoral Systems, edited by Erik Herron, Robert Pekkanen, and Matthew Shugart"
+  type: chapter
+  # TODO: own manuscript PDF (papers/Tucker_Duell_OHES_final.pdf), only if it is the accepted manuscript
+
+# ---- Working papers ----
+- title: "The Role of Representation in Rebel Appeal: Why Voters Express Support for Parliamentary Dissent"
+  with: "Jonathan Slapin"
   type: working-paper
   line: expectations
-  pdf: "#"
+  # TODO: pdf (papers/DDuellJSlapin_representationRebels.pdf)
 
-- title: "[Women's empowerment]"
-  authors: "Duell et al. [to confirm]"
-  year: 2025
-  venue: "Political Behavior"
-  type: article
+- title: "Upward Representation Bias: How Voters Sustain Political Inequality"
+  with: "Sveinung Arnesen, Mikael Johannesson, and Yvette Peters"
+  type: working-paper
   line: representation
+  # TODO: pdf (papers/arnesenDuellJohannessonPeters.pdf)
 
-- title: "[Candidate inferences]"
-  authors: "Duell et al. [to confirm]"
-  year: 2019
-  venue: "Electoral Studies"
-  type: article
-  line: representation
+- title: "Alleviating Discrimination"
+  with: "Dimitri Landa"
+  type: working-paper
+  line: identities
+  # TODO: pdf (papers/DDuellDLanda_alleviatingStrategicDiscrimination.pdf)
 
-- title: "[Neutrality and solidarity survey experiment]"
-  authors: "Senn and Duell [to confirm]"
-  year: 2026
-  venue: "[venue to confirm]"
-  type: article
+- title: "Social Heterogeneity and its Ambiguous Effect on Preferences for Redistribution"
+  type: working-paper
+  # TODO: pdf (papers/IDTAX_paper.pdf)
+
+- title: "Strategic Uncertainty and Group Bias"
+  with: "Catherine Hafer and Dimitri Landa"
+  type: working-paper
+  line: expectations
+  # Listed under work in progress on the old site; moved up because it is central to the agenda. TODO: pdf
+
+# ---- Work in progress ----
+- title: "And One For All? A Survey Experiment on Neutrality and Solidarity in European Defense"
+  with: "Martin Senn"
+  type: in-progress
   line: applications
   project: afp3
 
-- title: "[AFP3 chapter]"
-  authors: "[to confirm]"
-  year: 2026
-  venue: "[edited volume to confirm]"
-  type: chapter
-  project: afp3
+- title: "Foreign Aid and Motivational Crowding Out"
+  with: "Mollie Gerver, Patrick Lown, and Miranda Simon"
+  type: in-progress
+  line: applications
+
+- title: "Using Gratitude to Argue for Migrants' Rights"
+  with: "Mollie Gerver, Patrick Lown, and Miranda Simon"
+  type: in-progress
+
+- title: "Persuasive Arguments in Public Opinion Formation"
+  with: "Catherine Hafer and Dimitri Landa"
+  type: in-progress
+
+- title: "Pathways to Representation in Developing Democracies"
+  with: "Heidi Colleran"
+  type: in-progress
+  line: representation
+
+- title: "Social Identity and the Attribution of Blame"
+  with: "Daniel Müller"
+  type: in-progress
+  line: identities

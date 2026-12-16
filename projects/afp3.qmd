@@ -8,12 +8,12 @@ listing:
     contents: ../content/publications.yml
     template: ../_templates/publications.ejs
     include: { project: afp3 }
-    sort: "year desc"
+    sort: false
 ---
 
-AFP3 is a panel survey of Austrian public opinion on foreign policy, run with partners at the Austrian Federal Ministry for European and International Affairs and colleagues at the University of Innsbruck. *(Waves so far: to be added.)*
+AFP3 is a panel survey of Austrian public opinion on foreign policy, run with partners at the Austrian Federal Ministry for European and International Affairs and colleagues at the University of Innsbruck. Data releases are archived at AUSSDA, the Austrian Social Science Data Archive.
 
-**My role:** *[to be specified precisely, e.g. co-PI, survey design, data lead].*
+**My role:** methods lead.
 
 ## Data releases
 

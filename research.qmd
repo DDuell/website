@@ -5,27 +5,27 @@ listing:
     contents: content/publications.yml
     template: _templates/publications.ejs
     include: { line: institutions }
-    sort: "year desc"
+    sort: false
   - id: identities
     contents: content/publications.yml
     template: _templates/publications.ejs
     include: { line: identities }
-    sort: "year desc"
+    sort: false
   - id: expectations
     contents: content/publications.yml
     template: _templates/publications.ejs
     include: { line: expectations }
-    sort: "year desc"
+    sort: false
   - id: representation
     contents: content/publications.yml
     template: _templates/publications.ejs
     include: { line: representation }
-    sort: "year desc"
+    sort: false
   - id: applications
     contents: content/publications.yml
     template: _templates/publications.ejs
     include: { line: applications }
-    sort: "year desc"
+    sort: false
 ---
 
 I study how large and diverse societies manage to act collectively, and whether representative democracy actually helps them do it. My lab and survey experiments look at how institutions, identities, and expectations shape cooperation when groups differ.

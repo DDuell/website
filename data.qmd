@@ -4,7 +4,7 @@ listing:
   - id: replication
     contents: content/publications.yml
     template: _templates/data.ejs
-    sort: "year desc"
+    sort: false
   - id: afp3
     contents: content/afp3-releases.yml
     template: _templates/releases.ejs

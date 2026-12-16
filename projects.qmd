@@ -2,28 +2,30 @@
 title: "Projects"
 ---
 
-*Placeholder descriptions: one or two sentences, funder, role and period per project still to be added.*
-
 ## Austrian Foreign Policy Panel Project (AFP3)
 
-A panel survey of Austrian public opinion on foreign policy, run with partners at the Austrian foreign ministry and the University of Innsbruck. **Role: [to be specified, e.g. co-PI, survey design, data lead].** [Project page and data releases →](projects/afp3.qmd)
+A panel survey of Austrian public opinion on foreign policy, run with the Austrian Federal Ministry for European and International Affairs and colleagues at the University of Innsbruck. Data releases are archived at AUSSDA. **Role:** methods lead. [Project page and data releases →](projects/afp3.qmd)
 
-## Algorithmic governance (Norway)
+## Labor Market Integration of Ukrainian Refugees in Austria
 
-*(description to be added)*
+Funded by the Austrian Public Employment Service (AMS), 2023–24. PI, with Andreas Steinmayr and Sarah Behrens. Surveys and interviews on the barriers refugees from Ukraine face when entering the Austrian labor market.
 
-## Rebels (Thyssen Foundation)
+## Experimenting with Lotteries in Citizens' Assemblies: Learning from Deliberation on Legislation
 
-*(description to be added)*
+Funded by the British Academy/Leverhulme, 2022–24. With Brenda van Coppenolle. Tests how selecting participants by lot shapes deliberation and what citizens' assemblies can learn from legislative deliberation.
 
-## Ukrainian refugees (AMS)
+## Deliberation in Strategic Settings
 
-*(description to be added)*
+ERC-funded project led by Brenda van Coppenolle (Sciences Po); collaborator. Behavioral experiments on how communication and deliberation change collective decision-making.
 
-## British Academy / Leverhulme
+## Public Fairness Perceptions of Algorithmic Governance
 
-*(description to be added)*
+Funded by the Research Council of Norway. Collaborator, with Sveinung Arnesen (NORCE, PI), James S. Fishkin and Alice Siu (Stanford), and Mikael Poul Johannesson and Charlie Negri (NORCE). Deliberative polls and survey experiments on how citizens judge the fairness of algorithm-based government decisions and what this means for democratic legitimacy.
+
+## Rebels in Representative Democracy: The Appeal and Consequences of Political Defection in Europe
+
+Funded by the Fritz Thyssen Foundation. With Lea Kaftan, Sven-Oliver Proksch (PI), Jonathan Slapin, and Christopher Wratil. Survey experiments, survey data and social media analysis on when and why voters reward politicians who break with their party.
 
 ## Qualtrics
 
-*(description to be added)*
+*[Description to be added: funder/programme, year, topic.]*

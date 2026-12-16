@@ -4,4 +4,4 @@ title: "Curriculum Vitae"
 
 [Download CV (PDF)](files/cv/DDuell_cv.pdf){.btn .btn-primary}
 
-The CV PDF goes in `files/cv/`. Placeholder until the current version is added.
+

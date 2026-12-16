@@ -5,22 +5,22 @@ listing:
     contents: content/publications.yml
     template: _templates/publications.ejs
     include: { type: article }
-    sort: "year desc"
+    sort: false
   - id: chapters
     contents: content/publications.yml
     template: _templates/publications.ejs
     include: { type: chapter }
-    sort: "year desc"
+    sort: false
   - id: working
     contents: content/publications.yml
     template: _templates/publications.ejs
     include: { type: working-paper }
-    sort: "year desc"
+    sort: false
   - id: progress
     contents: content/publications.yml
     template: _templates/publications.ejs
     include: { type: in-progress }
-    sort: "year desc"
+    sort: false
 ---
 
 Full chronological list. For the same papers grouped by theme, see [Research](research.qmd).

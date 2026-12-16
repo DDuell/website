@@ -8,13 +8,13 @@ listing:
     contents: content/publications.yml
     template: _templates/publications.ejs
     include: { type: article }
-    sort: "year desc"
+    sort: false
     max-items: 3
 ---
 
 ::: {.home-hero}
 ::: {.home-photo}
-![](images/photo-placeholder.svg){fig-alt="Portrait of Dominik Duell"}
+![](images/DDuell_photo.jpg){fig-alt="Portrait of Dominik Duell"}
 :::
 ::: {.home-bio}
 ::: {.home-role}
@@ -26,7 +26,7 @@ I study how large and diverse societies manage to act collectively, and whether 
 :::
 
 ::: {.home-links}
-[CV](cv.qmd) [Publications](publications.qmd) [Google Scholar](https://scholar.google.com/) [ORCID](https://orcid.org/)
+[CV](cv.qmd) [Publications](publications.qmd) [Google Scholar](https://scholar.google.com/citations?user=ETjIHzgAAAAJ) [ORCID](https://orcid.org/0000-0001-5730-0715)
 :::
 :::
 :::
