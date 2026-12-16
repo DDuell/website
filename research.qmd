@@ -1,0 +1,70 @@
+---
+title: "Research"
+listing:
+  - id: institutions
+    contents: content/publications.yml
+    template: _templates/publications.ejs
+    include: { line: institutions }
+    sort: false
+  - id: identities
+    contents: content/publications.yml
+    template: _templates/publications.ejs
+    include: { line: identities }
+    sort: false
+  - id: expectations
+    contents: content/publications.yml
+    template: _templates/publications.ejs
+    include: { line: expectations }
+    sort: false
+  - id: representation
+    contents: content/publications.yml
+    template: _templates/publications.ejs
+    include: { line: representation }
+    sort: false
+  - id: applications
+    contents: content/publications.yml
+    template: _templates/publications.ejs
+    include: { line: applications }
+    sort: false
+---
+
+I study how large and diverse societies manage to act collectively, and whether representative democracy actually helps them do it. My lab and survey experiments look at how institutions, identities, and expectations shape cooperation when groups differ.
+
+
+
+## Institutions {#line-institutions}
+
+Groups often fail to act collectively even when everyone would gain. I study how institutional rules change that, starting with sanctions that fall on the group as a whole and with rules on who gets to take part. Lab experiments let me compare the same groups under different rules and see which ones sustain cooperation.
+
+::: {#institutions}
+:::
+
+## Identities {#line-identities}
+
+Diverse societies are made up of groups, and group identities shape how people treat each other and how they judge their representatives. My work shows how social identity weakens electoral accountability, when discrimination is strategic rather than a matter of taste, and how polarization changes who is selected into office. I also study which mechanisms behind group bias can be identified, and how discrimination can be reduced.
+
+::: {#identities}
+:::
+
+## Expectations and coordination {#line-expectations}
+
+Acting collectively depends on what people expect others to do. I study how voters coordinate on majorities, how strategic uncertainty about other groups feeds group bias, and how voters read and reward dissent within parties, signals that tell them whether representatives speak for the party line or for them.
+
+::: {#expectations}
+:::
+
+## Representation {#line-representation}
+
+Representative democracy rests on citizens' ability to choose representatives who will act for them. I study what voters infer from candidates' characteristics, how being represented by someone like oneself empowers women, and how voters' own choices can sustain unequal representation.
+
+::: {#representation}
+:::
+
+## Applications {#line-applications}
+
+The same questions run through specific policy fields: how central bank communication relates to public opinion, what citizens consider fair in immigration enforcement, when states' citizens support solidarity in collective defense, and how foreign aid affects motivation.
+
+::: {#applications}
+:::
+
+[Full chronological list →](publications.qmd)

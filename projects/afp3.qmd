@@ -1,0 +1,24 @@
+---
+title: "Austrian Foreign Policy Panel Project (AFP3)"
+listing:
+  - id: afp3-releases
+    contents: ../content/afp3-releases.yml
+    template: ../_templates/releases.ejs
+  - id: afp3-pubs
+    contents: ../content/publications.yml
+    template: ../_templates/publications.ejs
+    include: { project: afp3 }
+    sort: false
+---
+
+AFP3 is a panel survey of Austrian public opinion on foreign policy, run with the Austrian Federal Ministry for European and International Affairs and Martin Senn and Franz Eder (University of Innsbruck). Data releases are archived at AUSSDA, the Austrian Social Science Data Archive.
+
+## Data releases
+
+::: {#afp3-releases}
+:::
+
+## Publications
+
+::: {#afp3-pubs}
+:::

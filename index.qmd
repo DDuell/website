@@ -1,0 +1,66 @@
+---
+title: "Dominik Duell"
+pagetitle: "Dominik Duell, political scientist, University of Innsbruck"
+title-prefix: ""
+description: "Dominik Duell, political scientist at the University of Innsbruck, studies collective action and cooperation in diverse societies and the role of representative democracy, using lab and survey experiments."
+listing:
+  - id: recent
+    contents: content/publications.yml
+    template: _templates/publications.ejs
+    include: { type: article }
+    sort: false
+    max-items: 3
+---
+
+::: {.home-hero}
+::: {.home-photo}
+![](images/DDuell_photo.jpg){fig-alt="Portrait of Dominik Duell"}
+:::
+::: {.home-bio}
+::: {.home-role}
+Political scientist · University of Innsbruck
+:::
+
+::: {.home-pitch}
+I study how large and diverse societies manage to act collectively, and whether representative democracy actually helps them do it. My lab and survey experiments look at how institutions, identities, and expectations shape cooperation when groups differ.
+:::
+
+::: {.home-links}
+[CV](cv.qmd) [Publications](publications.qmd) [Google Scholar](https://scholar.google.com/citations?user=ETjIHzgAAAAJ) [ORCID](https://orcid.org/0000-0001-5730-0715)
+:::
+:::
+:::
+
+## Research lines
+
+::: {.home-lines}
+::: {.home-line}
+### [Institutions](research.qmd#line-institutions)
+Collective punishment and participation.
+:::
+::: {.home-line}
+### [Identities](research.qmd#line-identities)
+Polarization, discrimination, group bias, accountability.
+:::
+::: {.home-line}
+### [Expectations](research.qmd#line-expectations)
+Majorities, dissent, strategic uncertainty.
+:::
+::: {.home-line}
+### [Representation](research.qmd#line-representation)
+Candidate inferences, women's empowerment, representation bias.
+:::
+::: {.home-line}
+### [Applications](research.qmd#line-applications)
+Central banks, migration, defense, foreign aid.
+:::
+:::
+
+## Recent publications
+
+::: {#recent}
+:::
+
+::: {.press-box}
+**For press / Für Medien.** I comment on democratic legitimacy, losers' consent, polarization, migration and diversity, and experiments in political science. Ich stehe für Anfragen zu demokratischer Legitimität, Polarisierung, Migration und Diversität sowie Experimenten zur Verfügung. [Contact →](contact.qmd#press)
+:::

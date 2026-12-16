@@ -1,0 +1,37 @@
+---
+title: "Contact & press"
+---
+
+**Dominik Duell**  
+Department of Political Science  
+University of Innsbruck  
+*(street address to be added)*  
+6020 Innsbruck, Austria
+
+Email: [dominik.duell@uibk.ac.at](mailto:dominik.duell@uibk.ac.at)  
+[ORCID](https://orcid.org/0000-0001-5730-0715) · [Google Scholar](https://scholar.google.com/citations?user=ETjIHzgAAAAJ)
+
+## For press {#press}
+
+::: {.columns}
+::: {.column width="48%"}
+**English.** I am happy to comment on:
+
+- democratic legitimacy and losers' consent
+- political polarization
+- migration and diversity
+- experiments in political science
+- public opinion on Austrian foreign policy (AFP3 panel data)
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+**Deutsch.** Ich stehe gerne für Anfragen zur Verfügung zu:
+
+- demokratischer Legitimität und Akzeptanz von Wahlniederlagen
+- politischer Polarisierung
+- Migration und Diversität
+- Experimenten in der Politikwissenschaft
+- öffentlicher Meinung zur österreichischen Außenpolitik (AFP3-Paneldaten)
+:::
+:::

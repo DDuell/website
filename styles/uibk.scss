@@ -1,0 +1,27 @@
+/*-- scss:defaults --*/
+// University of Innsbruck corporate colours (uibk.ac.at/de/public-relations/services/logo/)
+$uibk-blue: #003361;
+$uibk-orange: #f39200;
+$primary: $uibk-blue;
+$secondary: $uibk-orange;
+$link-color: #1a5a9e;
+$link-hover-color: $uibk-blue;
+$headings-color: $uibk-blue;
+
+/*-- scss:rules --*/
+.home-hero { display: flex; gap: 2rem; align-items: flex-start; margin-bottom: 2rem; }
+.home-photo img { width: 200px; border-radius: 4px; box-shadow: 0 1px 4px rgba(0,0,0,.2); }
+.home-role { font-weight: 600; color: $uibk-blue; margin-bottom: .75rem; }
+.home-links a { margin-right: 1rem; }
+h2 { border-bottom: 2px solid $uibk-blue; padding-bottom: .25rem; }
+h2::after { content: ""; display: block; width: 3rem; height: 4px; background: $uibk-orange; margin-bottom: -6px; margin-top: .25rem; }
+a:hover { text-decoration-color: $uibk-orange; }
+.press-box { border-left-color: $uibk-orange !important; background: rgba($uibk-orange, .08) !important; }
+.home-line h3 a { color: $uibk-blue; font-weight: 600; text-decoration: none; border-bottom: 2px solid $uibk-orange; }
+.pub-links a { color: $uibk-blue; }
+.pub-links a:hover { background: $uibk-orange; border-color: $uibk-orange; color: #fff; }
+@media (max-width: 700px) { .home-hero { flex-direction: column; } }
+.navbar { border-bottom: 1px solid #dfe3e8; box-shadow: inset 0 4px 0 #003361; }
+.navbar-brand .navbar-title { font-weight: 700; }
+.navbar .nav-link.active { color: #003361 !important; box-shadow: inset 0 -3px 0 #f39200; }
+.navbar .nav-link:hover { color: #f39200 !important; }

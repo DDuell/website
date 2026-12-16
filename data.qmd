@@ -1,0 +1,25 @@
+---
+title: "Data, instruments, and code"
+listing:
+  - id: replication
+    contents: content/publications.yml
+    template: _templates/data.ejs
+    sort: false
+  - id: afp3
+    contents: content/afp3-releases.yml
+    template: _templates/releases.ejs
+---
+
+Replication packages are archived on [Harvard Dataverse](https://dataverse.harvard.edu/) and linked here by DOI. The list is generated from the same publication file as the Research page.
+
+## Replication packages
+
+::: {#replication}
+:::
+
+## Austrian Foreign Policy Panel Project (AFP3)
+
+Versioned public releases of the AFP3 panel. More about the project on its [project page](projects/afp3.qmd).
+
+::: {#afp3}
+:::

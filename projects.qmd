@@ -1,0 +1,19 @@
+---
+title: "Projects"
+---
+
+## Austrian Foreign Policy Panel Project (AFP3)
+
+A panel survey of Austrian public opinion on foreign policy, run with the Austrian Federal Ministry for European and International Affairs and Martin Senn and Franz Eder (University of Innsbruck). Data releases are archived at AUSSDA. [Project page and data releases →](projects/afp3.qmd)
+
+## Labor Market Integration of Ukrainian Refugees in Austria
+
+Funded by the Austrian Public Employment Service (AMS), 2023–24. PI, with Andreas Steinmayr and Sarah Behrens. Surveys and interviews on the barriers refugees from Ukraine face when entering the Austrian labor market.
+
+## Deliberation in Strategic Settings
+
+Experimental investigation of deliberation in politics: behavioral experiments on how communication and deliberation change collective decisions. With Brenda van Coppenolle (Sciences Po). The work is linked to two grants: *Experimenting with Lotteries in Citizens' Assemblies: Learning from Deliberation on Legislation* (British Academy/Leverhulme, 2022–24, with Brenda van Coppenolle), and the ERC project *Political Lotteries in European Democratisation* (PI Brenda van Coppenolle), in which I am a collaborator.
+
+## Rebels in Representative Democracy: The Appeal and Consequences of Political Defection in Europe
+
+Funded by the Fritz Thyssen Foundation. PI Sven-Oliver Proksch (Cologne); with Lea Kaftan, Jonathan Slapin, and Christopher Wratil. Survey experiments, survey data and social media analysis on when and why voters reward politicians who break with their party.

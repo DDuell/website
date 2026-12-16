@@ -1,0 +1,10 @@
+# AFP3 data releases (AUSSDA). Add one entry per release.
+# TODO: DOIs, exact release dates, codebook links; audit mentions a third release.
+- title: "Austrian Foreign Policy Panel Project (AFP3)"
+  version: "V2"
+  date: "2025"
+  doi: "[AUSSDA DOI]"
+- title: "Austrian Foreign Policy Panel Project (AFP3)"
+  version: "V1"
+  date: "2024"
+  doi: "[AUSSDA DOI]"

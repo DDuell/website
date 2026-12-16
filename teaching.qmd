@@ -1,0 +1,12 @@
+---
+title: "Teaching"
+listing:
+  - id: courses
+    contents: content/courses.yml
+    template: _templates/courses.ejs
+---
+
+Syllabi are provided as PDFs. Course materials (readings, slides, problem sets) are shared with enrolled students via the university's learning platform.
+
+::: {#courses}
+:::
