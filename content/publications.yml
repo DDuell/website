@@ -15,7 +15,8 @@
 #   replication: other replication link (e.g. GitHub) when there is no Dataverse DOI
 #
 # Imported from the old site (index.html) on 2026-12-16.
-# TODO marks: files that lived on the old server and need re-adding (own PDFs) or a Dataverse upload.
+# TODO marks: replication files that still need a Dataverse upload. Published-version PDFs are
+# deliberately not hosted until self-archiving rules are checked; the Paper link goes to the publisher.
 
 # ---- Articles ----
 - title: "Voices of the Party Base: How Supporters Want Established Parties to Respond to New Parties"
@@ -81,7 +82,7 @@
   line: applications
   doi: "10.1086/723990"
   dataverse: "10.7910/DVN/ZFOTRO"
-  # TODO: appendix PDF (papers/gerverDuellLown_proportionalImmigrationEnforcement_appendix.pdf)
+  appendix: "files/papers/gerverDuellLown_proportionalImmigrationEnforcement_appendix.pdf"
 
 - title: "Communicating the Rift: Voter Perceptions of Intra-Party Dissent in Parliaments"
   with: "Lea Kaftan, Sven-Oliver Proksch, Jonathan Slapin, and Christopher Wratil"
@@ -90,7 +91,7 @@
   type: article
   line: expectations
   doi: "10.1086/720645"
-  # TODO: appendix PDF (papers/duellKaftanProkschSlapinWratil_rift_appendix.pdf)
+  appendix: "files/papers/duellKaftanProkschSlapinWratil_rift_appendix.pdf"
   # TODO: replication zip (data/JOP_replicationFiles.zip) -> Dataverse
 
 - title: "Follow the Majority? How Voters Coordinate Electoral Support to Secure Club Goods"
@@ -100,7 +101,7 @@
   line: expectations
   url: "https://www.cambridge.org/core/journals/political-science-research-and-methods/article/abs/follow-the-majority-how-voters-coordinate-electoral-support-to-secure-club-goods/B267114B759FEDC85A192B5A7EE660FB"
   dataverse: "10.7910/DVN/EDGO9P"
-  # TODO: appendix PDF (papers/DDuell_followMajority_onlineAppendix.pdf)
+  appendix: "files/papers/DDuell_followMajority_onlineAppendix.pdf"
 
 - title: "Understanding Causal Mechanisms in the Study of Group Bias"
   with: "Dimitri Landa"
@@ -117,7 +118,7 @@
   type: article
   line: identities
   doi: "10.1086/709860"
-  # TODO: appendix PDF (papers/duellLanda_strategicDiscrimination_appendix.pdf)
+  appendix: "files/papers/duellLanda_strategicDiscrimination_appendix.pdf"
   # TODO: data (ATT/ATT_data.csv) -> Dataverse
 
 - title: "Political Polarization and Selection in Representative Democracies"
@@ -136,7 +137,7 @@
   line: representation
   url: "http://authors.elsevier.com/sd/article/S0261379418302257"
   replication: "https://github.com/mikajoh/descr"
-  # TODO: appendix PDF (papers/arnesenDuellJohannesson_suppInfo.pdf)
+  appendix: "files/papers/arnesenDuellJohannesson_suppInfo.pdf"
 
 - title: "Social Identity and Electoral Accountability"
   with: "Dimitri Landa"
@@ -146,7 +147,7 @@
   line: identities
   doi: "10.1111/ajps.12128"
   dataverse: "10.7910/DVN/24800"
-  # TODO: appendix PDF (papers/IDACC_supplemental_appendix.pdf)
+  appendix: "files/papers/IDACC_supplemental_appendix.pdf"
 
 - title: "Which Parties Can Lead Opinion? Experimental Evidence on Partisan Cue Taking in Multiparty Democracies"
   with: "Ted Brader and Joshua Tucker"
@@ -175,30 +176,30 @@
   year: 2018
   venue: "In The Oxford Handbook of Electoral Systems, edited by Erik Herron, Robert Pekkanen, and Matthew Shugart"
   type: chapter
-  # TODO: own manuscript PDF (papers/Tucker_Duell_OHES_final.pdf), only if it is the accepted manuscript
+  # HOLD: papers/Tucker_Duell_OHES_final.pdf until OUP self-archiving rules are checked
 
 # ---- Working papers ----
 - title: "The Role of Representation in Rebel Appeal: Why Voters Express Support for Parliamentary Dissent"
   with: "Jonathan Slapin"
   type: working-paper
   line: expectations
-  # TODO: pdf (papers/DDuellJSlapin_representationRebels.pdf)
+  pdf: "files/papers/DDuellJSlapin_representationRebels.pdf"
 
 - title: "Upward Representation Bias: How Voters Sustain Political Inequality"
   with: "Sveinung Arnesen, Mikael Johannesson, and Yvette Peters"
   type: working-paper
   line: representation
-  # TODO: pdf (papers/arnesenDuellJohannessonPeters.pdf)
+  pdf: "files/papers/arnesenDuellJohannessonPeters.pdf"
 
-- title: "Alleviating Discrimination"
+- title: "Alleviating Strategic Discrimination"
   with: "Dimitri Landa"
   type: working-paper
   line: identities
-  # TODO: pdf (papers/DDuellDLanda_alleviatingStrategicDiscrimination.pdf)
+  pdf: "files/papers/DDuellDLanda_alleviatingStrategicDiscrimination.pdf"
 
 - title: "Social Heterogeneity and its Ambiguous Effect on Preferences for Redistribution"
   type: working-paper
-  # TODO: pdf (papers/IDTAX_paper.pdf)
+  pdf: "files/papers/IDTAX_paper.pdf"
 
 - title: "Strategic Uncertainty and Group Bias"
   with: "Catherine Hafer and Dimitri Landa"
