@@ -4,7 +4,7 @@ title: "Projects"
 
 ## Austrian Foreign Policy Panel Project (AFP3)
 
-A panel survey of Austrian public opinion on foreign policy, run with the Austrian Federal Ministry for European and International Affairs and colleagues at the University of Innsbruck. Data releases are archived at AUSSDA. [Project page and data releases →](projects/afp3.qmd)
+A panel survey of Austrian public opinion on foreign policy, run with the Austrian Federal Ministry for European and International Affairs and Martin Senn and Franz Eder (University of Innsbruck). Data releases are archived at AUSSDA. [Project page and data releases →](projects/afp3.qmd)
 
 ## Labor Market Integration of Ukrainian Refugees in Austria
 
